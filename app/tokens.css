@@ -1,0 +1,78 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-noir-700: #3B352E;
+  --primitive-color-noir-800: #26221E;
+  --primitive-color-noir-900: #141210;
+  --primitive-color-noir-950: #0A0908;
+  --primitive-color-bone-100: #EDE6DA;
+  --primitive-color-bone-300: #C9BFB0;
+  --primitive-color-bone-500: #8D857A;
+  --primitive-color-ember-500: #E8490F;
+  --primitive-color-ember-700: #9C3008;
+  --primitive-color-ember-900: #451403;
+  --primitive-font-display: var(--font-fraunces), 'Fraunces', Georgia, serif;
+  --primitive-font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --primitive-font-mono: var(--font-geist-mono), 'SF Mono', monospace;
+  --primitive-motion-duration-micro: 180ms;
+  --primitive-motion-duration-base: 300ms;
+  --primitive-motion-duration-reveal: 1.1s;
+  --primitive-motion-duration-cine: 1.8s;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-cine: cubic-bezier(0.65, 0, 0.35, 1);
+  --primitive-tracking-display: -0.03em;
+  --primitive-tracking-label: 0.2em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #0A0908;
+  --foreground: #EDE6DA;
+  --card: #141210;
+  --card-foreground: #EDE6DA;
+  --popover: #141210;
+  --popover-foreground: #EDE6DA;
+  --primary: #EDE6DA;
+  --primary-foreground: #0A0908;
+  --secondary: #141210;
+  --secondary-foreground: #EDE6DA;
+  --muted: #141210;
+  --muted-foreground: #8D857A;
+  --accent: #26221E;
+  --accent-foreground: #EDE6DA;
+  --destructive: #9C3008;
+  --border: #26221E;
+  --input: #26221E;
+  --ring: #E8490F;
+  --radius: 0rem;
+  --ember: #E8490F;
+  --ember-dim: #451403;
+  --surface-line: #26221E;
+  --type-display: var(--font-fraunces), 'Fraunces', Georgia, serif;
+  --type-body: var(--font-geist-sans), system-ui, sans-serif;
+  --type-label: var(--font-geist-mono), 'SF Mono', monospace;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-cine: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-micro: 180ms;
+  --duration-base: 300ms;
+  --duration-reveal: 1.1s;
+  --tracking-display: -0.03em;
+  --tracking-label: 0.2em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --hero-title-size: clamp(3.5rem, 11vw, 10.5rem);
+  --hero-title-leading: 0.92;
+  --hero-kicker-size: 0.75rem;
+  --hero-glow: radial-gradient(ellipse 80% 55% at 50% 118%, rgba(232, 73, 15, 0.28), rgba(122, 39, 8, 0.12) 45%, transparent 70%);
+  --hero-vignette: linear-gradient(to bottom, rgba(10, 9, 8, 0.6), transparent 30%, transparent 72%, #0A0908 100%);
+  --button-primary-bg: #EDE6DA;
+  --button-primary-fg: #0A0908;
+  --button-primary-hover-bg: #E8490F;
+  --button-primary-hover-fg: #EDE6DA;
+  --button-ghost-border: #3B352E;
+  --button-ghost-hover-border: #8D857A;
+}
