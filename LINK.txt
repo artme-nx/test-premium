@@ -1,0 +1,8 @@
+Stranica online (GitHub Pages):
+https://artme-nx.github.io/test-premium/
+
+Repozitorij:
+https://github.com/artme-nx/test-premium
+
+Objavljeno: 2026-07-05
+Deploy: gh-pages branch (statički export iz `npm run build` → out/)
